@@ -1,253 +1,216 @@
-🚀 Finlytics
+# 🚀 Finlytics
 
-Finlytics is a multi-tenant Personal Finance SaaS platform that enables users to track expenses, analyze spending behavior, and gain actionable financial insights using database-driven analytics.
+**Finlytics** is a multi-tenant **Personal Finance SaaS platform** that enables users to track expenses, analyze spending behavior, and gain actionable financial insights using database-driven analytics.
 
-Built with the MERN stack and designed with production-grade architecture principles.
+Built with the **MERN stack** and designed with **production-grade architecture principles**.
 
-🌍 Live Demo
+---
 
-(To be added after deployment)
+## 🌍 Live Demo
 
-🎯 Vision
+> 🚧 To be added after deployment
 
-Finlytics is designed to simulate a real-world SaaS environment where:
+---
 
-Multiple users can securely manage personal financial data
+## 🎯 Vision
 
-Data is strictly isolated per user
+Finlytics is designed to simulate a **real-world SaaS environment** where:
 
-Analytics are computed at the database level using aggregation pipelines
+- Multiple users can securely manage personal financial data  
+- Data is strictly isolated per user  
+- Analytics are computed at the database level using aggregation pipelines  
+- Performance and scalability are considered from day one  
 
-Performance and scalability are considered from day one
+---
 
-🏗 Architecture Overview
-Frontend
+## 🏗 Architecture Overview
 
-React
+### 🔹 Frontend
+- React
+- Protected routing
+- Reusable component architecture
+- Server-side pagination integration
+- Chart-based analytics visualization
 
-Protected routing
+### 🔹 Backend
+- Node.js
+- Express.js
+- JWT Authentication
+- Role-based Authorization
+- Aggregation-driven analytics
+- Centralized error handling
+- Rate limiting & validation
 
-Reusable component architecture
+### 🔹 Database
+- MongoDB
+- Multi-tenant schema design
+- Aggregation pipelines for analytics
+- Indexed queries for performance
 
-Server-side pagination integration
+---
 
-Chart-based analytics visualization
+## 🔐 Core Features
 
-Backend
+### 1️⃣ Multi-Tenant User System
+- Secure authentication (JWT)
+- Role-based access (User / Admin)
+- Strict data isolation using `userId` filtering
+- Token expiration handling
 
-Node.js
+---
 
-Express.js
+### 2️⃣ Expense Management Engine
+- Add / Edit / Delete expenses
+- Categorization
+- Payment method tracking
+- Tags & notes
+- Date-based records
 
-JWT Authentication
+---
 
-Role-based Authorization
+### 3️⃣ Advanced Server-Side Data Handling
+- Server-side pagination
+- Dynamic filtering (date, category)
+- Sorting
+- Debounced search
+- Combined filter queries
 
-Aggregation-driven analytics
+---
 
-Centralized error handling
+### 4️⃣ Analytics Engine (MongoDB Aggregation)
 
-Rate limiting & validation
+Finlytics computes analytics at the **database layer** using aggregation pipelines.
 
-Database
+**Includes:**
+- Monthly spending trends
+- Category-wise breakdown
+- Top 3 spending categories
+- Average daily spending
+- Spending growth percentage
+- Budget usage percentage
 
-MongoDB
+---
 
-Multi-tenant schema design
+### 5️⃣ Budget Intelligence System
+- Monthly overall budget
+- Category-level budgets
+- Budget usage tracking
+- 80% usage alert
+- Projected end-of-month spending estimation
 
-Aggregation pipelines for analytics
+---
 
-Indexed queries for performance
-
-🔐 Core Features
-1️⃣ Multi-Tenant User System
-
-Secure authentication (JWT)
-
-Role-based access (User / Admin)
-
-Strict data isolation using userId filtering
-
-Token expiration handling
-
-2️⃣ Expense Management Engine
-
-Add / Edit / Delete expenses
-
-Categorization
-
-Payment method tracking
-
-Tags & notes
-
-Date-based records
-
-3️⃣ Advanced Server-Side Data Handling
-
-Server-side pagination
-
-Dynamic filtering (date, category)
-
-Sorting
-
-Debounced search
-
-Combined filter queries
-
-4️⃣ Analytics Engine (MongoDB Aggregation)
-
-Finlytics computes analytics at the database layer using aggregation pipelines.
-
-Includes:
-
-Monthly spending trends
-
-Category-wise breakdown
-
-Top 3 spending categories
-
-Average daily spending
-
-Spending growth percentage
-
-Budget usage percentage
-
-5️⃣ Budget Intelligence System
-
-Monthly overall budget
-
-Category-level budgets
-
-Budget usage tracking
-
-80% usage alert
-
-Projected end-of-month spending estimation
-
-6️⃣ Smart Insights Module
-
+### 6️⃣ Smart Insights Module
 Automated insights such as:
+- Spending growth alerts
+- Budget overrun warnings
+- Category trend detection
 
-Spending growth alerts
+---
 
-Budget overrun warnings
+### 7️⃣ Admin Dashboard
+- Total platform users
+- Total transactions
+- Platform-wide analytics
+- Most popular categories
 
-Category trend detection
+---
 
-7️⃣ Admin Dashboard
+### 8️⃣ Production-Grade Enhancements
+- Centralized error handling
+- Input validation
+- Rate limiting
+- Clean API structure
+- Reusable query builder utilities
+- Modular architecture
 
-Total platform users
+---
 
-Total transactions
+## 🧠 Technical Highlights
 
-Platform-wide analytics
+- True multi-tenant architecture
+- Database-level analytics computation
+- Clean separation of concerns
+- Scalable query structure
+- Performance-focused design
+- SaaS-style system modeling
 
-Most popular categories
+---
 
-8️⃣ Production-Grade Enhancements
+## 📁 Project Structure
 
-Centralized error handling
+### Backend
 
-Input validation
-
-Rate limiting
-
-Clean API structure
-
-Reusable query builder utilities
-
-Modular architecture
-
-🧠 Technical Highlights
-
-True multi-tenant architecture
-
-Database-level analytics computation
-
-Clean separation of concerns
-
-Scalable query structure
-
-Performance-focused design
-
-SaaS-style system modeling
-
-📁 Project Structure
-Backend
+```bash
 backend/
   config/
   controllers/
   middleware/
   models/
   routes/
-  utils/
   services/
-Frontend
+  utils/
+```
+
+### Frontend
+
+```bash
 frontend/
   components/
   pages/
   hooks/
   context/
-  utils/
   services/
-📊 API Design Philosophy
+  utils/
+```
 
-RESTful endpoints
+---
 
-Consistent response structure
+## 📊 API Design Philosophy
 
-Proper HTTP status codes
+- RESTful endpoints
+- Consistent response structure
+- Proper HTTP status codes
+- Error-first middleware flow
+- Token-protected routes
 
-Error-first middleware flow
+---
 
-Token-protected routes
+## 🚧 Development Roadmap
 
-🚧 Development Roadmap
+- [ ] Authentication system  
+- [ ] Expense CRUD  
+- [ ] Pagination & filtering  
+- [ ] Analytics aggregation  
+- [ ] Budget intelligence  
+- [ ] Smart insights engine  
+- [ ] Admin dashboard  
+- [ ] Deployment  
 
- Authentication system
+---
 
- Expense CRUD
+## 🛠 Tech Stack
 
- Pagination & filtering
+### Frontend
+- React
+- React Router
+- Axios
+- Chart Library
 
- Analytics aggregation
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- JWT
+- Bcrypt
 
- Budget intelligence
+### Deployment
+- TBD
 
- Smart insights engine
+---
 
- Admin dashboard
+## 👨‍💻 Author
 
- Deployment
+Built by **[Your Name]**
 
-🛠 Tech Stack
-
-Frontend:
-
-React
-
-React Router
-
-Axios
-
-Chart library
-
-Backend:
-
-Node.js
-
-Express
-
-MongoDB
-
-JWT
-
-Bcrypt
-
-Deployment:
-
-TBD
-
-👨‍💻 Author
-
-Built by [Your Name]
+---
